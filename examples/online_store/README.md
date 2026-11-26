@@ -9,6 +9,8 @@ The examples use the existing `agent_pathcheck` runtime and a fresh SQLite fixtu
 for each invocation. No refund, inventory change, promotion change, or external
 store access occurs. Money is integer USD cents. Forecasts are synthetic inputs.
 
+For the three recorded benchmark sweeps, including per-trial outcomes and examples of failed and repaired workflows, see the [benchmark reports and traces](../../traces/online_store/README.md).
+
 ## Run
 
 From the repository root with Python 3.12:
